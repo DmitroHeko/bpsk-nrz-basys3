@@ -17,6 +17,11 @@ na doske Basys 3; nameraná BER sa porovnáva s teóriou.
 | `setup_vivado_path.m` | Zadanie cesty k Vivadu (`hdlsetuptoolpath`) |
 | `find_receive_delay.m` | Hľadanie oneskorenia D skúšaním |
 | `waterfall.m` | Vykreslenie krivky BER |
+| `cosimulation.slx` | Model Simulink pre kosimuláciu (blok HDL Cosimulation) |
+| `fil_test.slx` | Model Simulink pre FIL (blok FIL) |
+| `hdlverifier_compile.m`, `hdlverifier_compile.tcl` | Skripty na kompiláciu HDL vytvorené sprievodcom `cosimWizard` |
+| `hdlverifier_gendll_cosimulation_wrapper.m`, `hdlverifier_gendll.tcl` | Skripty na vytvorenie knižnice HDL (Generate DLL) vytvorené sprievodcom |
+| `cosimWizard_cosimulation_wrapper.mat` | Uložené nastavenia sprievodcu `cosimWizard` |
 | `Cosimulation_Wizard_screenshots.pdf` | Príloha: všetky kroky nastavenia kosimulácie |
 | `FIL_Wizard_and_Board_screenshots.pdf` | Príloha: popis dosky Basys 3 a nastavenie FIL |
 | `model.png`, `convert.png`, `toolboxes.png`, `fil_model.png` | Model Simulink, nastavenia, nainštalované produkty, model FIL |
